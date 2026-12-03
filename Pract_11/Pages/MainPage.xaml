@@ -26,13 +26,14 @@
         <Button Click="Choose_Mag">Выбрать папку</Button>
 
 
-        <ListBox DisplayMemberPath="Name" Grid.Row="1" ItemsSource="{Binding list}" SelectedItem="{Binding SelectedS}" SelectionChanged="ListBox_SelectionChanged">
+        <ListBox DisplayMemberPath="Name" x:Name="listes" Grid.Row="1" ItemsSource="{Binding list}" SelectedItem="{Binding SelectedS}" SelectionChanged="ListBox_SelectionChanged">
             
         </ListBox>
+        <ScrollViewer  Grid.Row="1" Grid.Column="1" VerticalScrollBarVisibility="Auto" HorizontalScrollBarVisibility="Auto">
+            <TextBlock Text="{Binding allText.Textes}" TextWrapping="Wrap"  Grid.Row="1" Grid.Column="1" >
 
-        <TextBlock Text="{Binding allText}"  Grid.Row="1" Grid.Column="1" >
-            
-        </TextBlock>
-        
+            </TextBlock>
+        </ScrollViewer>
+
     </Grid>
 </Page>

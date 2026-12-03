@@ -11,7 +11,7 @@ namespace Pract_11.Models
 
         public static bool CheckDoc(string role,string name)
         {
-            if (name.Contains(".md")&&role== "«Редактор»")
+            if (name.Contains(".md") && role== "«Редактор»")
             {
                 return true;
             }

@@ -27,7 +27,7 @@ namespace Pract_11.Pages
     {
         public ObservableCollection<FileClass> list { get; set; } = new();
 
-        public string allText { get; set; } = "";//как заставить меняться в форме
+        public FileReader allText { get; set; } = new();//как заставить меняться в форме
         public FileClass? SelectedS { get; set; } = new();
 
         DocumentFacade df { get; set; } = new();
@@ -67,7 +67,14 @@ namespace Pract_11.Pages
             else
                 role = "«Редактор»";
 
-            allText = df.ReadDoc(SelectedS,role);
+            allText.Textes = df.ReadDoc(SelectedS,role);
+
+            if (allText.Textes == "")
+            {
+                SelectedS = null;
+
+                listes.SelectedItem = null;
+            }
         }
     }
 }

@@ -1,30 +1,30 @@
 {
-  "version": 3,
+  "version": 4,
   "targets": {
-    "net8.0-windows7.0": {}
+    "net8.0-windows": {}
   },
   "libraries": {},
   "projectFileDependencyGroups": {
-    "net8.0-windows7.0": []
+    "net8.0-windows": []
   },
   "packageFolders": {
-    "C:\\Users\\HardShop\\.nuget\\packages\\": {},
+    "C:\\Users\\st310-06\\.nuget\\packages\\": {},
     "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages": {}
   },
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\HardShop\\Desktop\\Projects\\Pract_11\\Pract_11\\Pract_11.csproj",
+      "projectUniqueName": "C:\\Users\\st310-06\\Desktop\\Демин\\Pract_11\\Pract_11\\Pract_11.csproj",
       "projectName": "Pract_11",
-      "projectPath": "C:\\Users\\HardShop\\Desktop\\Projects\\Pract_11\\Pract_11\\Pract_11.csproj",
-      "packagesPath": "C:\\Users\\HardShop\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\HardShop\\Desktop\\Projects\\Pract_11\\Pract_11\\obj\\",
+      "projectPath": "C:\\Users\\st310-06\\Desktop\\Демин\\Pract_11\\Pract_11\\Pract_11.csproj",
+      "packagesPath": "C:\\Users\\st310-06\\.nuget\\packages\\",
+      "outputPath": "C:\\Users\\st310-06\\Desktop\\Демин\\Pract_11\\Pract_11\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
       ],
       "configFilePaths": [
-        "C:\\Users\\HardShop\\AppData\\Roaming\\NuGet\\NuGet.Config",
+        "C:\\Users\\st310-06\\AppData\\Roaming\\NuGet\\NuGet.Config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
         "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
       ],
@@ -32,12 +32,12 @@
         "net8.0-windows"
       ],
       "sources": {
-        "C:\\Program Files (x86)\\Microsoft SDKs\\NuGetPackages\\": {},
-        "C:\\Program Files\\dotnet\\library-packs": {},
+        "C:\\Packages": {},
         "https://api.nuget.org/v3/index.json": {}
       },
       "frameworks": {
-        "net8.0-windows7.0": {
+        "net8.0-windows": {
+          "framework": "net8.0-windows7.0",
           "targetAlias": "net8.0-windows",
           "projectReferences": {}
         }
@@ -52,10 +52,11 @@
         "auditLevel": "low",
         "auditMode": "direct"
       },
-      "SdkAnalysisLevel": "9.0.300"
+      "SdkAnalysisLevel": "11.0.100"
     },
     "frameworks": {
-      "net8.0-windows7.0": {
+      "net8.0-windows": {
+        "framework": "net8.0-windows7.0",
         "targetAlias": "net8.0-windows",
         "imports": [
           "net461",
@@ -76,7 +77,7 @@
             "privateAssets": "none"
           }
         },
-        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\9.0.305/PortableRuntimeIdentifierGraph.json"
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\11.0.100/PortableRuntimeIdentifierGraph.json"
       }
     }
   }
